@@ -1,7 +1,14 @@
 # magical-skills
 
-Personal, reusable agent skills shared across devices. Add new skills under
+Personal, reusable agent skills and Copilot artifacts shared across devices. Add new skills under
 `skills/<skill-name>/`, with a `SKILL.md` file and any required supporting files.
+
+## Catalog
+
+- [Maestro](skills/maestro/SKILL.md) is an agent skill for feature delivery.
+- [Copilot workflow and reviewer](copilot/README.md) contains a reusable Dynamic
+  Workflow extension and a separately installed custom agent. These are not skills
+  or GitHub Actions workflows. The package is not auto-discovered in this repository.
 
 ## Maestro
 
